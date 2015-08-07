@@ -9,4 +9,4 @@ TEAM MEMBERS
 
 Abstract:
 
-Building A scientific and Programmable Calculator Using The Globus Tool Kit,the calculator can perform basic operations as well as some other Advanced operations like Trignometric Operations and Various other operations,the following application can be used as a service
+Building A scientific and Programmable Calculator Using The Globus Tool Kit,the calculator can perform basic operations as well as some other Advanced operations like Trignometric Operations and Various other operations,the following application is done in the Grid Environment.
